@@ -6,6 +6,7 @@ const { t } = useI18n();
 <template>
   <footer id="bottombar">
     <p>{{ t('copyright', { year: new Date().getFullYear() }) }}</p>
+    <p><a href="https://tools.pierodelgado.dev/">{{ t('footer-tools') }}</a></p>
   </footer>
 </template>
 
@@ -19,5 +20,9 @@ const { t } = useI18n();
 
 p{
   font-size: 0.85rem;
+}
+
+a{
+  color: var(--p-primary-color);
 }
 </style>

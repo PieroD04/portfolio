@@ -49,5 +49,6 @@
   "success-message": "Mensaje enviado exitosamente",
   "error-message": "Ocurrió un error al enviar el mensaje",
   "copyright": "Copyright © {year}. Todos los derechos reservados. Desarrollado por Piero Delgado",
+  "footer-tools": "Herramientas gratuitas",
   "mobile": "Móvil"
 }
