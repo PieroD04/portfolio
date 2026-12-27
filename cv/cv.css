@@ -1,0 +1,17 @@
+@font-face { font-family: Inter; src: url(../public/fonts/inter-latin.woff2); font-weight: 100 900; }
+@page { size: A4; margin: 14mm 16mm; }
+* { box-sizing: border-box; }
+body { font: 9.6pt/1.45 Inter, sans-serif; color: #1f2937; margin: 0; }
+a { color: inherit; text-decoration: none; }
+h1 { font-size: 20pt; letter-spacing: -.02em; margin: 0 0 1mm; color: #111827; }
+.contact { color: #4b5563; margin: 0 0 3.5mm; }
+h2 { font-size: 10pt; text-transform: uppercase; letter-spacing: .06em; color: #111827; border-bottom: .4mm solid #111827; margin: 5mm 0 2mm; padding-bottom: .8mm; }
+h3 { font-size: 10pt; margin: 0; }
+.row { display: flex; justify-content: space-between; margin-top: 2.5mm; }
+.row span, .role { color: #4b5563; }
+p { margin: 0; }
+ul { margin: 1mm 0 0; padding-left: 4.5mm; }
+li { margin-bottom: .7mm; }
+dl { display: grid; grid-template-columns: 42mm 1fr; gap: 1mm 3mm; margin: 0; }
+dt { font-weight: 600; }
+dd { margin: 0; }

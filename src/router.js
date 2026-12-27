@@ -2,7 +2,7 @@ import Homepage from '@/portfolio/pages/homepage.component.vue';
 import { localePath } from '@/locale-path.js';
 import projectData from '@/data/projects.json';
 
-const description = 'Android Developer at Fitia, building mobile apps with Kotlin and Jetpack Compose. UPC Software Engineering student; side projects in Vue, React and Spring Boot.';
+const description = 'Android Developer at Fitia, building mobile apps with Kotlin and Jetpack Compose. UPC Software Engineering graduate; side projects in Vue, React and Spring Boot.';
 
 const pages = [
     {
@@ -11,7 +11,7 @@ const pages = [
         en: { title: 'Piero Delgado | Software Engineer', description },
         es: {
             title: 'Piero Delgado | Desarrollador Android',
-            description: 'Desarrollador Android en Fitia, creando aplicaciones móviles con Kotlin y Jetpack Compose. Estudiante de Ingeniería de Software en la UPC (Perú); proyectos personales en Vue, React y Spring Boot.'
+            description: 'Desarrollador Android en Fitia, creando aplicaciones móviles con Kotlin y Jetpack Compose. Egresado de Ingeniería de Software en la UPC (Perú); proyectos personales en Vue, React y Spring Boot.'
         }
     },
     {

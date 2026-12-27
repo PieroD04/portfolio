@@ -1,9 +1,9 @@
 {
   "lang": "en",
   "hero-subtitle": "Android Developer at Fitia (YC S21)",
-  "hero-description": "Final-year Software Engineering student at UPC, in the top 10% of my class. I build mobile apps with Kotlin and Jetpack Compose and enjoy solving real-world problems through technology.",
+  "hero-description": "Software Engineering graduate from UPC, in the top 10% of my class. I build mobile apps with Kotlin and Jetpack Compose and enjoy solving real-world problems through technology.",
   "hero-button": "View my CV",
-  "hero-cv-url": "https://drive.google.com/file/d/1WP_o52nHD0mKoU9o99eQQI00VksQ9-RF/view?usp=sharing",
+  "hero-cv-url": "/cv/piero-delgado-cv-en.pdf",
   "experience-title": "Experience",
   "knowledge-title": "Skills",
   "certificates-title": "Certifications",
